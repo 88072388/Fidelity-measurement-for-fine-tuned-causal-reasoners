@@ -1,5 +1,4 @@
-# Fidelity measurement for fine-tuned causal reasoners (anonymous artifact)
-
+# Fidelity measurement for fine-tuned causal reasoners 
 Everything needed to rebuild the numbers in the paper from the released
 summaries, or to retrain from scratch on CLadder.
 
